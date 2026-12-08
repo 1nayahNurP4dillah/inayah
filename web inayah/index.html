@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <!-- EMAILJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f7f8;
+            color: #183746;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 650px;
+            margin: 55px auto;
+            text-align: center;
+        }
+
+        /* PROFILE */
+        .profile {
+            background: white;
+            padding: 40px 25px;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+        }
+
+        .profile img {
+            width: 145px;
+            height: 145px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #d8eeee;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+            color: #143849;
+        }
+
+        .description {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #657780;
+            margin-bottom: 25px;
+        }
+
+        /* BUTTONS */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 13px 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .instagram {
+            background: #e9f3f3;
+            color: #147d79;
+        }
+
+        .email {
+            background: #fcebea;
+            color: #bd5b56;
+        }
+
+        .contact {
+            background: #147d79;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            opacity: 0.85;
+        }
+
+        /* CONTACT SECTION */
+        .contact-section {
+            background: white;
+            margin-top: 25px;
+            padding: 35px 25px;
+            border-radius: 18px;
+            text-align: left;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+        }
+
+        .contact-section h2 {
+            text-align: center;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .contact-section p {
+            text-align: center;
+            color: #718087;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .contact-section p a {
+            color: #147d79;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .contact-section p a:hover {
+            text-decoration: underline;
+        }
+
+        /* FORM */
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #d6e0e3;
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: inherit;
+            outline: none;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #147d79;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: #147d79;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit-btn:disabled {
+            background: #9baead;
+            cursor: not-allowed;
+        }
+
+        #status {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            margin: 25px 0;
+            color: #87969c;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 480px) {
+            .container {
+                margin: 25px auto;
+            }
+
+            .profile {
+                padding: 30px 18px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .contact-section {
+                padding: 28px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- PROFILE -->
+        <section class="profile">
+
+            <img src="foto.jpg" alt="Foto Profil">
+
+            <h1>Inayah Nur Padillah</h1>
+
+            <p class="description">
+                Welcome to my personal space.
+                Let's connect and collaborate.
+            </p>
+
+            <!-- SOCIAL MEDIA -->
+            <div class="buttons">
+
+                <a class="btn instagram"
+                   href="https://www.instagram.com/_getguitar?fqnt=MW43NmU2aHJuOHVsMw=="
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+                <a class="btn email"
+                   href="mailto:nayeom0905@gmail.com">
+                    Email Me
+                </a>
+
+                <a class="btn contact" href="#contact">
+                    Contact / Join
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT FORM -->
+        <section class="contact-section" id="contact">
+
+            <h2>Let's Connect.</h2>
+
+            <p>
+                Hubungi saya atau tuliskan alasan ingin bergabung.
+                Pesan akan dikirim ke
+                <a href="mailto:nayeom0905@gmail.com">
+                    nayeom0905@gmail.com
+                </a>
+            </p>
+
+            <form id="contact-form">
+
+                <div class="form-group">
+                    <label for="name">Nama</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Masukkan nama lengkap"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Masukkan email kamu"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Tulis pesan atau alasan kamu..."
+                        required></textarea>
+                </div>
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                    id="submit-btn"
+                    disabled>
+                    Kirim Pesan
+                </button>
+
+                <div id="status" role="status" aria-live="polite">
+                    Nama, email, dan pesan dikirim ke pemilik melalui EmailJS dan Gmail. Gunakan hanya email milik sendiri atau guru yang setuju untuk pengujian.
+
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            © 2026 Inayah Website. Praktik ASJ.
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT EMAILJS -->
+    <script>
+
+        // KONFIGURASI EMAILJS
+        const SERVICE_ID = "ISI_SERVICE_ID";
+        const TEMPLATE_ID = "ISI_TEMPLATE_ID";
+        const PUBLIC_KEY = "ISI_PUBLIC_KEY";
+
+        const form = document.getElementById("contact-form");
+        const button = document.getElementById("submit-btn");
+        const status = document.getElementById("status");
+
+        let emailReady = false;
+
+        try {
+
+            const configured =
+                SERVICE_ID !== "ISI_SERVICE_ID" &&
+                TEMPLATE_ID !== "ISI_TEMPLATE_ID" &&
+                PUBLIC_KEY !== "ISI_PUBLIC_KEY";
+
+            if (configured && typeof emailjs !== "undefined") {
+
+                emailjs.init({
+                    publicKey: PUBLIC_KEY
+                });
+
+                emailReady = true;
+                button.disabled = false;
+                status.textContent = "Formulir siap digunakan.";
+
+            }
+
+        } catch (error) {
+
+            status.textContent = "EmailJS gagal dimuat.";
+
+        }
+
+        // PROSES PENGIRIMAN EMAIL
+        form.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+            if (!emailReady) {
+                status.textContent = "EmailJS belum dikonfigurasi.";
+                return;
+            }
+
+            button.disabled = true;
+            button.textContent = "Mengirim...";
+            status.textContent = "Pesan sedang dikirim...";
+
+            try {
+
+                // SATU SUBMIT UNTUK DUA EMAIL
+                await emailjs.sendForm(
+                    SERVICE_ID,
+                    TEMPLATE_ID,
+                    form
+                );
+
+                status.textContent =
+                    "Pesan berhasil dikirim! Terima kasih.";
+
+                status.style.color = "#147d79";
+
+                form.reset();
+
+            } catch (error) {
+
+                console.error("EmailJS Error:", error);
+
+                status.textContent =
+                    "Gagal mengirim pesan. Silakan coba lagi.";
+
+                status.style.color = "#d9534f";
+
+            } finally {
+
+                button.disabled = !emailReady;
+                button.textContent = "Kirim Pesan";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
